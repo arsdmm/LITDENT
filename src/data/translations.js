@@ -16,7 +16,7 @@ export const translations = {
     hero: {
       title: "Smile. Feel. Glow.",
       text:
-        "Erleben Sie moderne, luxuriöse Zahnmedizin mit persönlicher Betreuung und höchsten ästhetischen Ansprüchen.",
+        "Wir begleiten Sie auf dem Weg zu einem gesunden und schönen Lächeln.",
     },
 
     footer: {
@@ -53,10 +53,22 @@ export const translations = {
     infoTitle: "Patienteninformationen",
 
     patientCards: [
-        "Privatpatienten",
-        "Gesetzlich Versicherte",
-        "Finanzierungsmöglichkeiten",
-        "Notfälle",
+    {
+        title: "Erstbesuch",
+        text: "Ihr erster Besuch bei LIT DENT.\n\n• Was Sie mitbringen sollten\n• Anamnese\n• Digitale Diagnostik\n• Persönliche Beratung",
+    },
+    {
+        title: "Finanzierung & Ratenzahlung",
+        text: "• Finanzierung bis 72 Monate\n• Flexible Monatsraten\n• Transparente Kostenplanung",
+    },
+    {
+        title: "Für Angstpatienten",
+        text: "• Ruhige Atmosphäre\n• Schmerzarmes Behandlungskonzept\n• Persönliche Betreuung",
+    },
+    {
+        title: "Zahnärztlicher Notfall",
+        text: "• Akute Schmerzen\n• Abgebrochener Zahn\n• Schwellungen\n• Schnelle Terminvergabe",
+    },
     ],
 
     patientCardText:
@@ -167,7 +179,7 @@ export const translations = {
     hero: {
       title: "Smile. Feel. Glow.",
       text:
-        "Experience modern luxury dentistry with personal care and the highest aesthetic standards.",
+        "We accompany you on your journey to a healthy and beautiful smile.",
     },
 
     footer: {
@@ -204,10 +216,22 @@ export const translations = {
     infoTitle: "Patient Information",
 
     patientCards: [
-        "Private Patients",
-        "Public Insurance",
-        "Financing Options",
-        "Emergencies",
+    {
+        title: "First Visit",
+        text: "Your first visit to LIT DENT.\n\n• What to bring\n• Medical history\n• Digital diagnostics\n• Personal consultation",
+    },
+    {
+        title: "Financing & Payment Plans",
+        text: "• Financing up to 72 months\n• Flexible monthly payments\n• Transparent treatment planning",
+    },
+    {
+        title: "For Anxious Patients",
+        text: "• Calm atmosphere\n• Gentle treatment approach\n• Personal care",
+    },
+    {
+        title: "Dental Emergency",
+        text: "• Acute pain\n• Broken tooth\n• Swelling\n• Fast appointment scheduling",
+    },
     ],
 
     patientCardText:

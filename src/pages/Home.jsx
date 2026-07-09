@@ -32,7 +32,12 @@ function Home() {
           </div>
         </div>
 
-        <div className="min-h-[520px] bg-[url('https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=1200&auto=format&fit=crop')] bg-cover bg-center" />
+        <div
+            className="min-h-[520px] bg-cover bg-center"
+            style={{
+                backgroundImage: "url('/litdent_team.jpg')",
+            }}
+        />
       </section>
       <ScrollReveal>
       <section className="mx-auto max-w-7xl px-6 py-20">
@@ -114,15 +119,18 @@ function Home() {
             </div>
 
             <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {t.home.patientCards.map((item)=> (
+            {t.home.patientCards.map((item) => (
                 <div
-                key={item}
-                className="rounded-2xl border border-[#eadfce] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#b08a45] hover:shadow-lg"
+                    key={item.title}
+                    className="rounded-2xl border border-[#eadfce] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#b08a45] hover:shadow-lg"
                 >
-                <h3 className="text-lg font-medium text-[#2a2118]">{item}</h3>
-                <p className="mt-3 text-sm leading-6 text-[#5a5a5a]">
-                    {t.home.patientCardText}
-                </p>
+                    <h3 className="text-lg font-medium text-[#2a2118]">
+                        {item.title}
+                    </h3>
+
+                    <p className="mt-3 whitespace-pre-line text-sm leading-6 text-[#5a5a5a]">
+                        {item.text}
+                    </p>
                 </div>
             ))}
             </div>
