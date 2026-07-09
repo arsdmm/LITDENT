@@ -113,7 +113,7 @@ function Home() {
                 {t.home.infoLabel}
             </p>
 
-            <h2 className="mt-4 font-serif text-4xl text-[#2a2118] md:text-5xl">
+            <h2 className="mt-4 break-words font-serif text-3xl leading-tight text-[#2a2118] sm:text-4xl md:text-5xl">
                 {t.home.infoTitle}
             </h2>
             </div>
